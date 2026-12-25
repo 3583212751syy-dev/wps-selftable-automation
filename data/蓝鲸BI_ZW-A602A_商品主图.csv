@@ -1,0 +1,2 @@
+﻿SKU,主图URL(BI原始-I),高清图URL(-O),高清原图URL(-F),图片ID,备注
+ZW-A602A,https://http2.mlstatic.com/D_685504-MLM122300226384_122026-I.jpg,https://http2.mlstatic.com/D_685504-MLM122300226384_122026-O.jpg,https://http2.mlstatic.com/D_685504-MLM122300226384_122026-F.jpg,D_685504-MLM122300226384_122026,I=约90px原始; O=约400-500px; F=约1200px高清；三者HTTP 200可访问
